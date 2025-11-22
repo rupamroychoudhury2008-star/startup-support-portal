@@ -1,0 +1,26 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Env variables
+backend/.env
+frontend/.env
+
+# Build outputs
+dist/
+build/
+
+# Editor
+.vscode/
+.DS_Store
+
+# Logs
+*.log
+
+# Google/Gemini keys
+gcp-key.json
+*.json
+
+# OS junk
+Thumbs.db
